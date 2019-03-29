@@ -13,5 +13,5 @@
 ## Sprint planning (1 hour)
 * Update board with any new requested features
 * Go through backlog, starting at top, and for each:
-* * d
+  * d
 * Processes
