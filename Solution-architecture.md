@@ -10,4 +10,6 @@ React enables developers to use a special syntax that combines Javascript, HTML,
 
 When the user accesses a page that needs data from the backend (e.g. the timeline with all the posts), the frontend calls, via an HTTP request, the backend api, which is still in Rails. The backend is hosted on a completely different server, in a different instance of Heroku. 
 
+Here is a diagram: https://drive.google.com/file/d/1pgB0gf7awnIFoDCF_GsRiOGcv0-j0oKL/view?usp=sharing. 
+
 In addition, we had to change how we authenticated. Previously Devise had handled this all for us, but in the updated solution we also used the 'Devise Token Auth' gem - see the Authentication wiki page for more info: https://github.com/acodeguy/acebook-rails-gang-of-four/wiki/Authentication-model.
