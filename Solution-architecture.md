@@ -8,7 +8,7 @@ When we switched to React, all the views were moved to a completely separate fro
 
 React enables developers to use a special syntax that combines Javascript, HTML, and CSS, to create single page applications. When it is ready to deploy, you run a command to build the app, which transforms the special Javascript down to basic HTML, CSS, and Javascript. It's then ready to be deployed onto a very simple server with a single route, on Heroku. When the user visits a page, the server sends the entire frontend application to the client. 
 
-When the user accesses a page that needs data from the backend (e.g. the timeline with all the posts), the frontend calls, via an HTTP request, the backend api, which is still in Rails. The backend is hosted on a completely different server, in a different instance of Heroku. 
+When the user accesses a page that needs data from the backend (e.g. the timeline with all the posts), the frontend calls, via an HTTP request, the backend api, which is still in Rails. The backend is hosted on a completely different server, in a different instance of Heroku. The api returns the requested data in JSON format. 
 
 Here is a diagram: https://drive.google.com/file/d/1pgB0gf7awnIFoDCF_GsRiOGcv0-j0oKL/view?usp=sharing. 
 
